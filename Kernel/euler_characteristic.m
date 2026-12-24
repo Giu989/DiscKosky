@@ -184,7 +184,7 @@ prepareCountRegulatedMS[twistPoly_,propagatorVariables_,propagatorVariablesCut_,
 		]&,
 		{propagatorVariables,nuParams}
 	] // DeleteCases[0];
-	denominator = activeProduct*twistPoly;
+	denominator = (*activeProduct**)twistPoly;
 	system = Join[specialization["ConstraintSystem"],numerators,{1-DiscKoskyExtraVar*denominator}] // DeleteCases[0];
 	systemVariables = Join[specialization["VariablePrefix"],propagatorVariables]//Flatten;
 	job = prepareIrreducibleMonomialJob[system,systemVariables,prime,Sequence@@FilterRules[{opts},Options[findIrreducibleMonomials]]];

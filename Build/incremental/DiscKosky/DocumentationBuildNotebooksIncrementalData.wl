@@ -8,8 +8,8 @@
    "FileHash" -> "HN7WCa0SBIqyS3SPl7qjKW7rxMNy4gAFi9scj8HWplw="|>, 
  "English/ReferencePages/Symbols/CountSectorsRegulated.nb" -> 
   <|"Result" -> Success["ProcessedNotebook", <|"Action" -> "Build", 
-      "Time" -> Quantity[1.196627, "Seconds"]|>], 
-   "FileHash" -> "f7Ne+gUUi1O26+ot+4wxeOgpMnO59GfMw/xHn1/FivI="|>, 
+      "Time" -> Quantity[9.358421, "Seconds"]|>], 
+   "FileHash" -> "xhMBwNcuRGDqHxxv6UiG4VneXL41cLcpO3I7ne/ZcfY="|>, 
  "English/ReferencePages/Symbols/CountSectorsUnregulated.nb" -> 
   <|"Result" -> Success["ProcessedNotebook", <|"Action" -> "Build", 
       "Time" -> Quantity[1.155606, "Seconds"]|>], 
